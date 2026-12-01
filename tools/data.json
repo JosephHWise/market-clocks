@@ -165,13 +165,6 @@
    "lat": 39.76
   },
   {
-   "st": "OK",
-   "city": "Collinsville",
-   "n": 1,
-   "lon": -95.84,
-   "lat": 36.36
-  },
-  {
    "st": "IN",
    "city": "Terre Haute",
    "n": 1,
@@ -226,6 +219,27 @@
    "n": 1,
    "lon": -80.24,
    "lat": 36.1
+  },
+  {
+   "st": "IN",
+   "city": "Indianapolis",
+   "n": 1,
+   "lon": -86.16,
+   "lat": 39.77
+  },
+  {
+   "st": "VA",
+   "city": "Glen Allen",
+   "n": 1,
+   "lon": -77.48,
+   "lat": 37.67
+  },
+  {
+   "st": "VA",
+   "city": "Petersburg",
+   "n": 1,
+   "lon": -77.4,
+   "lat": 37.23
   }
  ]
 }
