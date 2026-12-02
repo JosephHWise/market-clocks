@@ -144,20 +144,6 @@
  ],
  "blasted": [
   {
-   "st": "IN",
-   "city": "Terre Haute",
-   "n": 1,
-   "lon": -87.41,
-   "lat": 39.47
-  },
-  {
-   "st": "PA",
-   "city": "Pittsburgh",
-   "n": 1,
-   "lon": -79.99,
-   "lat": 40.44
-  },
-  {
    "st": "TN",
    "city": "Madison",
    "n": 1,
@@ -191,13 +177,6 @@
    "n": 1,
    "lon": -77.48,
    "lat": 37.67
-  },
-  {
-   "st": "VA",
-   "city": "Petersburg",
-   "n": 1,
-   "lon": -77.4,
-   "lat": 37.23
   },
   {
    "st": "AL",
