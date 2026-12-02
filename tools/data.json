@@ -172,20 +172,6 @@
    "lat": 40.44
   },
   {
-   "st": "VA",
-   "city": "Richmond",
-   "n": 1,
-   "lon": -77.44,
-   "lat": 37.54
-  },
-  {
-   "st": "SC",
-   "city": "Columbia",
-   "n": 1,
-   "lon": -81.03,
-   "lat": 34.0
-  },
-  {
    "st": "TN",
    "city": "Madison",
    "n": 1,
@@ -226,6 +212,27 @@
    "n": 1,
    "lon": -77.4,
    "lat": 37.23
+  },
+  {
+   "st": "AL",
+   "city": "Montgomery",
+   "n": 1,
+   "lon": -86.3,
+   "lat": 32.37
+  },
+  {
+   "st": "IL",
+   "city": "Springfield",
+   "n": 1,
+   "lon": -89.65,
+   "lat": 39.78
+  },
+  {
+   "st": "OK",
+   "city": "Sapulpa",
+   "n": 1,
+   "lon": -96.11,
+   "lat": 35.99
   }
  ]
 }
