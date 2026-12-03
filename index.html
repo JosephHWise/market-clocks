@@ -154,8 +154,8 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--wall
 const MARKETS = [
   { id: "NC", name: "North Carolina", tz: "America/New_York", count: 4, cities: "Charlotte 2 · Goldsboro · High Point" },
   { id: "VA", name: "Virginia",       tz: "America/New_York", count: 3, cities: "Portsmouth · Richmond · Petersburg" },
-  { id: "OH", name: "Ohio",           tz: "America/New_York", count: 4, cities: "Cincinnati 2 · Cleveland 2" },
-  { id: "OK", name: "Oklahoma",       tz: "America/Chicago",  count: 2, cities: "Oklahoma City · Tulsa" },
+  { id: "OH", name: "Ohio",           tz: "America/New_York", count: 5, cities: "Cincinnati 2 · Cleveland 2 · Columbus" },
+  { id: "OK", name: "Oklahoma",       tz: "America/Chicago",  count: 1, cities: "Tulsa" },
   { id: "SC", name: "South Carolina", tz: "America/New_York", count: 1, cities: "Columbia" },
   { id: "TN", name: "Tennessee",      tz: "America/Chicago",  count: 2, cities: "Knoxville · Memphis" },
   { id: "IN", name: "Indiana",        tz: "America/Indiana/Indianapolis", count: 7, cities: "Indianapolis 4 · South Bend · Greenwood · Evansville" },
@@ -164,7 +164,6 @@ const MARKETS = [
 ];
 // Every city with deals in escrow (In Escrow group, Oct 23, 2026). n = deals, at = map position.
 const CITIES = [
-  { st: "OK", name: "Oklahoma City", n: 1, at: [470,379] },
   { st: "NE", name: "Omaha", n: 1, at: [499,246.5] },
   { st: "IN", name: "Indianapolis", n: 4, at: [667.5,271.5] },
   { st: "SC", name: "Columbia", n: 1, at: [776.5,390.5] },
@@ -185,6 +184,7 @@ const CITIES = [
   { st: "CA", name: "Oakland", n: 1, at: [37.5,261.5] },
   { st: "CA", name: "Simi Valley", n: 1, at: [78.5,356] },
   { st: "VA", name: "Petersburg", n: 1, at: [828.5,306.5] },
+  { st: "OH", name: "Columbus", n: 1, at: [721.5,261] },
 ];
 // properties blasted out to buyers (Dispo - Live Properties), pulled Dec 3, 2026
 const BLASTED = [

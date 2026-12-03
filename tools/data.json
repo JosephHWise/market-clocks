@@ -2,13 +2,6 @@
  "asof": "2026-12-03",
  "escrow": [
   {
-   "st": "OK",
-   "city": "Oklahoma City",
-   "n": 1,
-   "lon": -97.52,
-   "lat": 35.47
-  },
-  {
    "st": "NE",
    "city": "Omaha",
    "n": 1,
@@ -147,6 +140,13 @@
    "n": 1,
    "lon": -77.4,
    "lat": 37.23
+  },
+  {
+   "st": "OH",
+   "city": "Columbus",
+   "n": 1,
+   "lon": -82.99,
+   "lat": 39.96
   }
  ],
  "blasted": [
