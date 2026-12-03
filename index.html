@@ -132,7 +132,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--wall
 <div class="wrap">
   <header>
     <h1>Kingdom Homes · Market Clocks</h1>
-    <div class="sub" id="asof">Nine market clocks · 27 in escrow · 8 blasted out as of Dec 3, 2026</div>
+    <div class="sub" id="asof">Nine market clocks · 27 in escrow · 10 blasted out as of Dec 3, 2026</div>
   </header>
   <section class="wall" id="wall" aria-label="Market clocks"></section>
   <aside class="map-panel" aria-label="U.S. time zone map">
@@ -196,12 +196,14 @@ const BLASTED = [
   { st: "IL", name: "Springfield", n: 1, at: [607.5,276.5] },
   { st: "OK", name: "Sapulpa", n: 1, at: [496,367] },
   { st: "NC", name: "High Point", n: 1, at: [787.5,343.5] },
+  { st: "VA", name: "Roanoke", n: 1, at: [784,313.5] },
+  { st: "IN", name: "Hammond", n: 1, at: [641,232.5] },
 ];
 // cities whose time zone differs from the rest of their state (East Tennessee runs on Eastern time)
 const CITY_TZ = {
   "TN:Chattanooga": "America/New_York", "TN:Lupton City": "America/New_York", "TN:Knoxville": "America/New_York",
   "TN:Cleveland": "America/New_York", "TN:Johnson City": "America/New_York", "TN:Kingsport": "America/New_York", "TN:Bristol": "America/New_York",
-  "IN:Evansville": "America/Chicago", "IN:Terre Haute": "America/Chicago",
+  "IN:Evansville": "America/Chicago", "IN:Terre Haute": "America/Chicago", "IN:Hammond": "America/Chicago",
 };
 const SMALL_STATES = new Set(["CT", "DE", "MA", "MD", "NH", "NJ", "RI", "VT"]);
 const TOUR_START = 9, TOUR_END = 18;
