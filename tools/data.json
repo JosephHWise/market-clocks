@@ -1,13 +1,6 @@
 {
- "asof": "2026-12-03",
+ "asof": "2026-12-04",
  "escrow": [
-  {
-   "st": "NE",
-   "city": "Omaha",
-   "n": 1,
-   "lon": -95.94,
-   "lat": 41.26
-  },
   {
    "st": "IN",
    "city": "Indianapolis",
@@ -144,13 +137,6 @@
  ],
  "blasted": [
   {
-   "st": "TN",
-   "city": "Madison",
-   "n": 1,
-   "lon": -86.71,
-   "lat": 36.26
-  },
-  {
    "st": "OH",
    "city": "Cincinnati",
    "n": 1,
@@ -163,13 +149,6 @@
    "n": 1,
    "lon": -80.24,
    "lat": 36.1
-  },
-  {
-   "st": "VA",
-   "city": "Glen Allen",
-   "n": 1,
-   "lon": -77.48,
-   "lat": 37.67
   },
   {
    "st": "AL",
