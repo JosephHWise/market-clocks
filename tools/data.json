@@ -151,32 +151,11 @@
  ],
  "blasted": [
   {
-   "st": "OH",
-   "city": "Cincinnati",
-   "n": 1,
-   "lon": -84.51,
-   "lat": 39.1
-  },
-  {
-   "st": "AL",
-   "city": "Montgomery",
-   "n": 1,
-   "lon": -86.3,
-   "lat": 32.37
-  },
-  {
    "st": "IL",
    "city": "Springfield",
    "n": 1,
    "lon": -89.65,
    "lat": 39.78
-  },
-  {
-   "st": "OK",
-   "city": "Sapulpa",
-   "n": 1,
-   "lon": -96.11,
-   "lat": 35.99
   },
   {
    "st": "VA",
