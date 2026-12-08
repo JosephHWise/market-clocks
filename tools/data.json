@@ -58,13 +58,6 @@
    "lat": 35.96
   },
   {
-   "st": "TN",
-   "city": "Memphis",
-   "n": 1,
-   "lon": -90.05,
-   "lat": 35.15
-  },
-  {
    "st": "OH",
    "city": "Cleveland",
    "n": 2,
@@ -205,6 +198,20 @@
    "n": 1,
    "lon": -79.99,
    "lat": 40.44
+  },
+  {
+   "st": "OK",
+   "city": "Oklahoma City",
+   "n": 1,
+   "lon": -97.52,
+   "lat": 35.47
+  },
+  {
+   "st": "OH",
+   "city": "Lima",
+   "n": 1,
+   "lon": -84.11,
+   "lat": 40.74
   }
  ]
 }
