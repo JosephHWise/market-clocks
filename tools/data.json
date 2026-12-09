@@ -4,7 +4,7 @@
   {
    "st": "IN",
    "city": "Indianapolis",
-   "n": 5,
+   "n": 4,
    "lon": -86.16,
    "lat": 39.77
   },
@@ -150,13 +150,6 @@
   }
  ],
  "blasted": [
-  {
-   "st": "IL",
-   "city": "Springfield",
-   "n": 1,
-   "lon": -89.65,
-   "lat": 39.78
-  },
   {
    "st": "MO",
    "city": "Kansas City",
