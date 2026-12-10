@@ -130,7 +130,7 @@
   {
    "st": "OK",
    "city": "Oklahoma City",
-   "n": 2,
+   "n": 1,
    "lon": -97.52,
    "lat": 35.47
   },
@@ -147,16 +147,23 @@
    "n": 1,
    "lon": -95.99,
    "lat": 36.15
-  }
- ],
- "blasted": [
+  },
+  {
+   "st": "TN",
+   "city": "Chattanooga",
+   "n": 1,
+   "lon": -85.31,
+   "lat": 35.05
+  },
   {
    "st": "MO",
    "city": "Kansas City",
    "n": 1,
    "lon": -94.58,
    "lat": 39.1
-  },
+  }
+ ],
+ "blasted": [
   {
    "st": "IN",
    "city": "Indianapolis",
@@ -198,6 +205,20 @@
    "n": 1,
    "lon": -84.11,
    "lat": 40.74
+  },
+  {
+   "st": "IN",
+   "city": "South Bend",
+   "n": 1,
+   "lon": -86.25,
+   "lat": 41.68
+  },
+  {
+   "st": "VA",
+   "city": "Roanoke",
+   "n": 1,
+   "lon": -79.94,
+   "lat": 37.27
   }
  ]
 }
