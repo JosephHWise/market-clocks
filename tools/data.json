@@ -16,13 +16,6 @@
    "lat": 34.0
   },
   {
-   "st": "OH",
-   "city": "Cincinnati",
-   "n": 1,
-   "lon": -84.51,
-   "lat": 39.1
-  },
-  {
    "st": "NC",
    "city": "Goldsboro",
    "n": 1,
@@ -168,6 +161,13 @@
    "n": 1,
    "lon": -89.65,
    "lat": 39.78
+  },
+  {
+   "st": "OH",
+   "city": "Dayton",
+   "n": 1,
+   "lon": -84.19,
+   "lat": 39.76
   }
  ],
  "blasted": [
