@@ -93,13 +93,6 @@
    "lat": 37.97
   },
   {
-   "st": "CA",
-   "city": "Oakland",
-   "n": 1,
-   "lon": -122.27,
-   "lat": 37.8
-  },
-  {
    "st": "VA",
    "city": "Petersburg",
    "n": 1,
@@ -144,7 +137,7 @@
   {
    "st": "OK",
    "city": "Tulsa",
-   "n": 1,
+   "n": 2,
    "lon": -95.99,
    "lat": 36.15
   },
