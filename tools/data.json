@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-14",
  "escrow": [
   {
    "st": "IN",
@@ -53,7 +53,7 @@
   {
    "st": "OH",
    "city": "Cleveland",
-   "n": 2,
+   "n": 1,
    "lon": -81.69,
    "lat": 41.5
   },
@@ -165,27 +165,6 @@
  ],
  "blasted": [
   {
-   "st": "IN",
-   "city": "Indianapolis",
-   "n": 2,
-   "lon": -86.16,
-   "lat": 39.77
-  },
-  {
-   "st": "OK",
-   "city": "Enid",
-   "n": 1,
-   "lon": -97.88,
-   "lat": 36.4
-  },
-  {
-   "st": "SC",
-   "city": "Pickens",
-   "n": 1,
-   "lon": -82.71,
-   "lat": 34.88
-  },
-  {
    "st": "AL",
    "city": "Mobile",
    "n": 1,
@@ -212,6 +191,13 @@
    "n": 1,
    "lon": -79.94,
    "lat": 37.27
+  },
+  {
+   "st": "CA",
+   "city": "Riverside",
+   "n": 1,
+   "lon": -117.4,
+   "lat": 33.95
   }
  ]
 }
