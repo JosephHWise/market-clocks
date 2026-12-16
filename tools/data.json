@@ -60,16 +60,9 @@
   {
    "st": "NC",
    "city": "Charlotte",
-   "n": 2,
+   "n": 1,
    "lon": -80.84,
    "lat": 35.23
-  },
-  {
-   "st": "VA",
-   "city": "Richmond",
-   "n": 1,
-   "lon": -77.44,
-   "lat": 37.54
   },
   {
    "st": "VA",
