@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "escrow": [
   {
    "st": "IN",
@@ -150,27 +150,6 @@
   }
  ],
  "blasted": [
-  {
-   "st": "AL",
-   "city": "Mobile",
-   "n": 1,
-   "lon": -88.04,
-   "lat": 30.69
-  },
-  {
-   "st": "PA",
-   "city": "Pittsburgh",
-   "n": 1,
-   "lon": -79.99,
-   "lat": 40.44
-  },
-  {
-   "st": "CA",
-   "city": "Riverside",
-   "n": 1,
-   "lon": -117.4,
-   "lat": 33.95
-  },
   {
    "st": "SC",
    "city": "Columbia",
