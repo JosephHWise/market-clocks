@@ -32,16 +32,9 @@
   {
    "st": "NC",
    "city": "Charlotte",
-   "n": 2,
+   "n": 1,
    "lon": -80.84,
    "lat": 35.23
-  },
-  {
-   "st": "IN",
-   "city": "Hammond",
-   "n": 1,
-   "lon": -87.5,
-   "lat": 41.58
   },
   {
    "st": "VA",
@@ -132,7 +125,7 @@
   {
    "st": "OH",
    "city": "Cleveland",
-   "n": 1,
+   "n": 2,
    "lon": -81.69,
    "lat": 41.5
   },
@@ -163,6 +156,20 @@
    "n": 1,
    "lon": -81.19,
    "lat": 35.26
+  },
+  {
+   "st": "VA",
+   "city": "Shawsville",
+   "n": 1,
+   "lon": -80.26,
+   "lat": 37.17
+  },
+  {
+   "st": "NC",
+   "city": "Winston Salem",
+   "n": 1,
+   "lon": -80.24,
+   "lat": 36.1
   }
  ]
 }
