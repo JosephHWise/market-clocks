@@ -121,13 +121,6 @@
    "lat": 37.27
   },
   {
-   "st": "CA",
-   "city": "Bakersfield",
-   "n": 1,
-   "lon": -119.02,
-   "lat": 35.37
-  },
-  {
    "st": "OK",
    "city": "Sapulpa",
    "n": 1,
@@ -198,6 +191,20 @@
    "n": 1,
    "lon": -80.24,
    "lat": 36.1
+  },
+  {
+   "st": "OK",
+   "city": "Oklahoma City",
+   "n": 1,
+   "lon": -97.52,
+   "lat": 35.47
+  },
+  {
+   "st": "NC",
+   "city": "Fayetteville",
+   "n": 1,
+   "lon": -78.88,
+   "lat": 35.05
   }
  ]
 }
