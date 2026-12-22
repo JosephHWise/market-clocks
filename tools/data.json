@@ -119,6 +119,27 @@
    "n": 1,
    "lon": -79.94,
    "lat": 37.27
+  },
+  {
+   "st": "CA",
+   "city": "Bakersfield",
+   "n": 1,
+   "lon": -119.02,
+   "lat": 35.37
+  },
+  {
+   "st": "OK",
+   "city": "Sapulpa",
+   "n": 1,
+   "lon": -96.11,
+   "lat": 35.99
+  },
+  {
+   "st": "OH",
+   "city": "Columbus",
+   "n": 1,
+   "lon": -82.99,
+   "lat": 39.96
   }
  ],
  "blasted": [
