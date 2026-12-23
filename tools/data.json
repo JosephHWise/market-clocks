@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "escrow": [
   {
    "st": "IN",
@@ -21,13 +21,6 @@
    "n": 1,
    "lon": -77.99,
    "lat": 35.38
-  },
-  {
-   "st": "NC",
-   "city": "High Point",
-   "n": 1,
-   "lon": -80.0,
-   "lat": 35.96
   },
   {
    "st": "NC",
@@ -133,6 +126,20 @@
    "n": 1,
    "lon": -82.99,
    "lat": 39.96
+  },
+  {
+   "st": "VA",
+   "city": "Portsmouth",
+   "n": 1,
+   "lon": -76.3,
+   "lat": 36.84
+  },
+  {
+   "st": "OH",
+   "city": "Cleveland",
+   "n": 1,
+   "lon": -81.69,
+   "lat": 41.5
   }
  ],
  "blasted": [
@@ -151,25 +158,11 @@
    "lat": 41.5
   },
   {
-   "st": "NC",
-   "city": "High Point",
-   "n": 1,
-   "lon": -80.0,
-   "lat": 35.96
-  },
-  {
    "st": "TN",
    "city": "Memphis",
    "n": 1,
    "lon": -90.05,
    "lat": 35.15
-  },
-  {
-   "st": "MO",
-   "city": "Saint Louis",
-   "n": 1,
-   "lon": -90.2,
-   "lat": 38.63
   },
   {
    "st": "NC",
