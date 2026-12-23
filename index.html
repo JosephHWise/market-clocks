@@ -132,7 +132,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--wall
 <div class="wrap">
   <header>
     <h1>Kingdom Homes · Market Clocks</h1>
-    <div class="sub" id="asof">Nine market clocks · 22 in escrow · 9 blasted out as of Dec 23, 2026</div>
+    <div class="sub" id="asof">Nine market clocks · 20 in escrow · 9 blasted out as of Dec 23, 2026</div>
   </header>
   <section class="wall" id="wall" aria-label="Market clocks"></section>
   <aside class="map-panel" aria-label="U.S. time zone map">
@@ -153,8 +153,8 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--wall
 // Edit this list to swap markets. Order sets the wall order.
 const MARKETS = [
   { id: "NC", name: "North Carolina", tz: "America/New_York", count: 3, cities: "Goldsboro · Charlotte · Winston Salem" },
-  { id: "VA", name: "Virginia",       tz: "America/New_York", count: 4, cities: "Glen Allen · Norfolk · Roanoke · Portsmouth" },
-  { id: "OH", name: "Ohio",           tz: "America/New_York", count: 4, cities: "Lima · Dayton · Columbus · Cleveland" },
+  { id: "VA", name: "Virginia",       tz: "America/New_York", count: 3, cities: "Glen Allen · Roanoke · Portsmouth" },
+  { id: "OH", name: "Ohio",           tz: "America/New_York", count: 3, cities: "Lima · Dayton · Columbus" },
   { id: "OK", name: "Oklahoma",       tz: "America/Chicago",  count: 3, cities: "Oklahoma City · Tulsa · Sapulpa" },
   { id: "SC", name: "South Carolina", tz: "America/New_York", count: 1, cities: "Columbia" },
   { id: "TN", name: "Tennessee",      tz: "America/Chicago",  count: 1, cities: "Chattanooga" },
@@ -178,12 +178,10 @@ const CITIES = [
   { st: "IL", name: "Springfield", n: 1, at: [607.5,276.5] },
   { st: "OH", name: "Dayton", n: 1, at: [701.5,268] },
   { st: "IN", name: "South Bend", n: 1, at: [661.5,228.5] },
-  { st: "VA", name: "Norfolk", n: 1, at: [850,311] },
   { st: "VA", name: "Roanoke", n: 1, at: [784,313.5] },
   { st: "OK", name: "Sapulpa", n: 1, at: [496,367] },
   { st: "OH", name: "Columbus", n: 1, at: [721.5,261] },
   { st: "VA", name: "Portsmouth", n: 1, at: [850,311] },
-  { st: "OH", name: "Cleveland", n: 1, at: [738.5,223] },
 ];
 // properties blasted out to buyers (Dispo - Live Properties), pulled Dec 23, 2026
 const BLASTED = [
