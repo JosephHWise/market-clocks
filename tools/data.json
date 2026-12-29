@@ -144,25 +144,11 @@
    "lat": 41.5
   },
   {
-   "st": "TN",
-   "city": "Memphis",
-   "n": 1,
-   "lon": -90.05,
-   "lat": 35.15
-  },
-  {
    "st": "VA",
    "city": "Shawsville",
    "n": 1,
    "lon": -80.26,
    "lat": 37.17
-  },
-  {
-   "st": "OK",
-   "city": "Oklahoma City",
-   "n": 1,
-   "lon": -97.52,
-   "lat": 35.47
   },
   {
    "st": "NC",
