@@ -158,13 +158,6 @@
    "lat": 37.17
   },
   {
-   "st": "NC",
-   "city": "Winston Salem",
-   "n": 1,
-   "lon": -80.24,
-   "lat": 36.1
-  },
-  {
    "st": "OK",
    "city": "Oklahoma City",
    "n": 1,
@@ -198,6 +191,13 @@
    "n": 1,
    "lon": -81.04,
    "lat": 35.24
+  },
+  {
+   "st": "OH",
+   "city": "Cincinnati",
+   "n": 1,
+   "lon": -84.51,
+   "lat": 39.1
   }
  ]
 }
